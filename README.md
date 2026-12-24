@@ -3,3 +3,5 @@
 - [ml7](ml7/models.py) - кластеризация
 - [ml8](ml8/) - нейросети на numpy и pytorch
 - [ml9](ml9/cnn.ipynb) - свёрточные нейросети
+- [movielens](movielens/) - анализ фильмов, командный проект
+- [food & nutrition](nutrition/) - подбор рецептов, командный проект
